@@ -9,6 +9,6 @@ const response = await fetch(`https://api.openweathermap.org/data/4.0/onecall/cu
 //wait for the response
 const data = await response.json();
 console.log(data)
-return response.json(data, { status: response.status });
+return Response.json(data, { status: response.status });
 
 }
